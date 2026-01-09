@@ -1,0 +1,300 @@
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.service-card {
+  background: linear-gradient(180deg, #0b1c2d, #060d14);
+  animation: float 6s ease-in-out infinite;
+  transition: all 0.4s ease;
+}
+
+/* Slight delay for each card */
+.service-card:nth-child(1) {
+  animation-delay: 0s;
+}
+.service-card:nth-child(2) {
+  animation-delay: 1s;
+}
+.service-card:nth-child(3) {
+  animation-delay: 2s;
+}
+.service-card:hover {
+  transform: translateY(-14px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(13, 110, 253, 0.35);
+}
+
+
+
+/* ..........................hero section.............................. */
+
+.hero-buttons .btn {
+  height: 56px;
+  min-width: 180px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.35s ease;
+}
+
+.hero-btn-primary {
+  background-color: #2563eb;
+  border: none;
+}
+
+.hero-btn-primary:hover {
+  background-color: #1e4fd8;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.5);
+}
+
+.hero-btn-outline {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.hero-btn-outline:hover {
+  background-color: #ffffff;
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(255, 255, 255, 0.25);
+}
+/* HERO BACKGROUND */
+.hero-section {
+  background:
+    radial-gradient(circle at right, rgba(37,99,235,0.25), #000 65%),
+    url("/assets/images/space.jpg") center/cover no-repeat;
+  overflow: hidden;
+}
+
+/* TEXT SLIDE FROM LEFT (SMOOTH & SLOW) */
+.hero-text {
+  animation: slideFromLeft 1.4s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes slideFromLeft {
+  from {
+    transform: translateX(-80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* IMAGE FADE + FLOAT */
+.hero-image {
+  animation: fadeInRight 1.6s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInRight {
+  from {
+    transform: translateX(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* FLOATING IMAGE MOTION */
+.floating-img {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+  100% { transform: translateY(0px); }
+}
+
+/* BUTTON STYLES */
+.hero-btn-primary,
+.hero-btn-outline {
+  height: 56px;
+  min-width: 180px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.4s ease;
+}
+
+/* PRIMARY BUTTON */
+.hero-btn-primary {
+  background-color: #2563eb;
+  border: none;
+  color: #fff;
+}
+
+.hero-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.5);
+}
+
+/* OUTLINE BUTTON */
+.hero-btn-outline {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  color: #fff;
+}
+
+.hero-btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-3px);
+}
+
+/* BUTTON CLICK → TRANSPARENT */
+.hero-btn-primary:active,
+.hero-btn-outline:active {
+  background: transparent !important;
+  color: #fff;
+  box-shadow: none;
+  transform: scale(0.97);
+}
+
+/* ..........................................what we do.............................................. */
+
+/* SERVICE CARD */
+.service-card {
+  transition: all 0.4s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+/* SERVICE ICON */
+.service-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.service-icon img {
+  width: 100%;
+  filter: drop-shadow(0 10px 25px rgba(37, 99, 235, 0.4));
+  transition: transform 0.4s ease;
+}
+
+/* ICON MOVE ON HOVER */
+.service-card:hover .service-icon img {
+  transform: scale(1.1) rotate(3deg);
+}
+ 
+/* .............................Smartwork section............................................................................................... */
+
+/* SMART WORK SECTION */
+.smart-work-section {
+  min-height: 80vh;
+  background:
+    linear-gradient(
+      rgba(0, 20, 60, 0.75),
+      rgba(0, 20, 60, 0.75)
+    ),
+    url("/assets/images/it-bg.jpg") center/cover no-repeat;
+}
+
+/* BUTTON */
+.smart-work-section .btn-primary {
+  background-color: #2563eb;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.4s ease;
+}
+
+.smart-work-section .btn-primary:hover {
+  background-color: #1e4fd8;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.5);
+}
+
+/* ANIMATIONS */
+.animate-slide-up {
+  animation: slideUp 1s ease forwards;
+  opacity: 0;
+}
+
+.animate-slide-up.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.animate-slide-up.delay-2 {
+  animation-delay: 0.6s;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* .................................footer........................................... */
+
+/* MAIN FOOTER */
+.footer-section {
+  background-color: #162437;
+}
+
+/* TEXT */
+.footer-text {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+/* TITLES */
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* LINKS */
+.footer-links li {
+  margin-bottom: 10px;
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #38bdf8;
+  transform: translateX(6px);
+}
+
+/* SOCIAL ICONS */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #1b2c41;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background-color: #38bdf8;
+  transform: translateY(-4px);
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  background-color: #22364d;
+}
